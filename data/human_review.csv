@@ -1,0 +1,13 @@
+company_id,final_call,reason
+CO-01,Accept,No findings and the assumptions match the history.
+CO-02,Reject,The rationale and the numbers tell different stories. Return it and ask which growth rate was intended.
+CO-03,Reject,A specialty retailer without a Q4 peak would mislead any stock or staffing plan built on this forecast.
+CO-04,Reject,"The downside case is not a downside. All scenarios need regenerating, not just Q3."
+CO-05,Reject,One wrong total puts the other figures in doubt. Recalculate and resubmit.
+CO-06,Adjust,The central forecast is reasonable. Widen the range to match past volatility before anyone relies on it.
+CO-07,Reject,The forecast may be fine but its input data is not. Fix the source file and rerun.
+CO-08,Adjust,Operating leverage alone does not explain a nine-point margin jump. Use the historical margin unless evidence is provided.
+CO-09,Accept,Nothing available before 2025 pointed to a problem.
+CO-10,Adjust,"OVERRIDE: every rule passed, but the rationale credits store openings and footfall for a software company. The numbers can stand; the reasoning cannot."
+CO-11,Adjust,"OVERRIDE: the growth gap comes from a volatile final year, not a contradiction in the forecast. Keep it, and flag low confidence."
+CO-12,Accept,No findings and the assumptions match the history.

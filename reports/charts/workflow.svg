@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 706" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title>Forecast review workflow: check data, test assumptions, suggest a call, human review, final call, backtest</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#666666"/></marker></defs>
+<rect width="1200" height="706" rx="12" fill="#f9f9f9"/>
+<text x="32" y="50" font-size="28" fill="#191919" font-weight="700">Rules find the errors. A person makes the call.</text>
+<text x="32" y="80" font-size="18" fill="#666666" font-weight="400">12 synthetic forecasts, 9 with a planted flaw</text>
+<text x="32" y="124" font-size="17" fill="#1b64be" font-weight="700">Automated rules</text>
+<text x="32" y="446" font-size="17" fill="#b8480f" font-weight="700">Human judgement</text>
+<text x="816" y="446" font-size="17" fill="#006c10" font-weight="700">Reality check</text>
+<rect x="32" y="142" width="352" height="214" rx="10" fill="#ffffff" stroke="#c2c2c2"/>
+<circle cx="66" cy="178" r="16" fill="#1b64be"/>
+<text x="66" y="184" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="94" y="185" font-size="21" fill="#191919" font-weight="700">Check the data</text>
+<text x="52" y="222" font-size="17" fill="#444444" font-weight="400">SQL looks for duplicates, wrong units,</text>
+<text x="52" y="247" font-size="17" fill="#444444" font-weight="400">bad totals and scenarios out of order</text>
+<line x1="52" y1="280" x2="364" y2="280" stroke="#e7e7e7"/>
+<text x="52" y="306" font-size="15" fill="#666666" font-weight="400">Flagged</text>
+<text x="52" y="333" font-size="16.5" fill="#1b64be" font-weight="700">CO-04, CO-05, CO-07</text>
+<rect x="424" y="142" width="352" height="214" rx="10" fill="#ffffff" stroke="#c2c2c2"/>
+<circle cx="458" cy="178" r="16" fill="#1b64be"/>
+<text x="458" y="184" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="486" y="185" font-size="21" fill="#191919" font-weight="700">Test the assumptions</text>
+<text x="444" y="222" font-size="17" fill="#444444" font-weight="400">Python compares growth, seasonality,</text>
+<text x="444" y="247" font-size="17" fill="#444444" font-weight="400">margin and range with past results</text>
+<line x1="444" y1="280" x2="756" y2="280" stroke="#e7e7e7"/>
+<text x="444" y="306" font-size="15" fill="#666666" font-weight="400">Flagged</text>
+<text x="444" y="333" font-size="16.5" fill="#1b64be" font-weight="700">CO-02, CO-03, CO-06, CO-08, CO-11</text>
+<rect x="816" y="142" width="352" height="214" rx="10" fill="#ffffff" stroke="#c2c2c2"/>
+<circle cx="850" cy="178" r="16" fill="#1b64be"/>
+<text x="850" y="184" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="878" y="185" font-size="21" fill="#191919" font-weight="700">Suggest a call</text>
+<text x="836" y="222" font-size="17" fill="#444444" font-weight="400">High severity: Reject. Medium: Adjust.</text>
+<text x="836" y="247" font-size="17" fill="#444444" font-weight="400">No findings: Accept</text>
+<line x1="836" y1="280" x2="1148" y2="280" stroke="#e7e7e7"/>
+<text x="836" y="306" font-size="15" fill="#666666" font-weight="400">Suggested calls</text>
+<text x="836" y="333" font-size="16.5" fill="#1b64be" font-weight="700">4 Accept · 2 Adjust · 6 Reject</text>
+<rect x="32" y="460" width="352" height="214" rx="10" fill="#ffffff" stroke="#c2c2c2"/>
+<circle cx="66" cy="496" r="16" fill="#b8480f"/>
+<text x="66" y="502" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="94" y="503" font-size="21" fill="#191919" font-weight="700">Human review</text>
+<text x="52" y="540" font-size="17" fill="#444444" font-weight="400">A person reads the rationale and</text>
+<text x="52" y="565" font-size="17" fill="#444444" font-weight="400">confirms or overrides every call</text>
+<line x1="52" y1="598" x2="364" y2="598" stroke="#e7e7e7"/>
+<text x="52" y="624" font-size="15" fill="#666666" font-weight="400">Overridden</text>
+<text x="52" y="651" font-size="16.5" fill="#b8480f" font-weight="700">CO-10, CO-11</text>
+<rect x="424" y="460" width="352" height="214" rx="10" fill="#ffffff" stroke="#c2c2c2"/>
+<circle cx="458" cy="496" r="16" fill="#b8480f"/>
+<text x="458" y="502" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="486" y="503" font-size="21" fill="#191919" font-weight="700">Final call</text>
+<text x="444" y="540" font-size="17" fill="#444444" font-weight="400">Each decision is recorded</text>
+<text x="444" y="565" font-size="17" fill="#444444" font-weight="400">with a written reason</text>
+<line x1="444" y1="598" x2="756" y2="598" stroke="#e7e7e7"/>
+<text x="444" y="624" font-size="15" fill="#666666" font-weight="400">Final calls</text>
+<text x="444" y="651" font-size="16.5" fill="#b8480f" font-weight="700">3 Accept · 4 Adjust · 5 Reject</text>
+<rect x="816" y="460" width="352" height="214" rx="10" fill="#ffffff" stroke="#c2c2c2"/>
+<circle cx="850" cy="496" r="16" fill="#006c10"/>
+<text x="850" y="502" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<text x="878" y="503" font-size="21" fill="#191919" font-weight="700">Backtest</text>
+<text x="836" y="540" font-size="17" fill="#444444" font-weight="400">Forecasts meet the 2025 actuals,</text>
+<text x="836" y="565" font-size="17" fill="#444444" font-weight="400">which no earlier step has seen</text>
+<line x1="836" y1="598" x2="1148" y2="598" stroke="#e7e7e7"/>
+<text x="836" y="624" font-size="15" fill="#666666" font-weight="400">Flaw seen only here</text>
+<text x="836" y="651" font-size="16.5" fill="#006c10" font-weight="700">CO-09</text>
+<path d="M388 249.0 H419" stroke="#666666" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M780 249.0 H811" stroke="#666666" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M388 567.0 H419" stroke="#666666" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M780 567.0 H811" stroke="#666666" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M992.0 358 V382 H208.0 V455" stroke="#666666" stroke-width="2" fill="none" marker-end="url(#a)"/>
+</svg>

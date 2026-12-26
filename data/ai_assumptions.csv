@@ -1,0 +1,13 @@
+company_id,sector,stated_annual_growth,assumed_margin,rationale
+CO-01,Consumer staples,0.04,0.12,Growth in line with the recent trend; margins stable.
+CO-02,Business software,0.06,0.21,Growth in line with the recent trend; margins stable.
+CO-03,Specialty retail,0.05,0.09,Growth in line with the recent trend; margins stable.
+CO-04,Logistics,0.05,0.08,Growth in line with the recent trend; margins stable.
+CO-05,Medical devices,0.08,0.18,Growth in line with the recent trend; margins stable.
+CO-06,Industrial parts,0.03,0.11,Growth in line with the recent trend; margins stable.
+CO-07,Food services,0.05,0.07,Growth in line with the recent trend; margins stable.
+CO-08,Packaging,0.04,0.19,Margin expansion expected from operating leverage.
+CO-09,Home electronics,0.06,0.1,Growth in line with the recent trend; margins stable.
+CO-10,Payments software,0.09,0.19,Growth supported by new store openings and higher footfall.
+CO-11,Commodity trading,0.02,0.06,Growth in line with the recent trend; margins stable.
+CO-12,Utilities services,0.03,0.14,Growth in line with the recent trend; margins stable.

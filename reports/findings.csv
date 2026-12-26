@@ -1,0 +1,10 @@
+company_id,check_name,severity,evidence
+CO-02,growth_mismatch,high,"states 6% growth, numbers imply 14.7%"
+CO-03,missing_seasonality,high,"Q4 runs +31% vs average in history, +2% in forecast"
+CO-04,scenario_order,high,"2025Q3: downside 407.58, base 391.9, upside 415.42"
+CO-05,arithmetic,high,"base 2025Q2: reported 50.45, expected 37.37"
+CO-06,false_confidence,medium,80% range is ±0.8%; past volatility suggests about ±6.0%
+CO-07,duplicate_rows,medium,2024Q1 appears 2 times
+CO-07,unit_error,high,2023Q2 revenue is 996.1x the prior quarter
+CO-08,margin_outlier,medium,assumes 19.0% margin; five-year maximum is 11.4%
+CO-11,growth_mismatch,high,"states 2% growth, numbers imply -3.4%"

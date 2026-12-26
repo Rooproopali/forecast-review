@@ -1,0 +1,10 @@
+company_id,flaw,description,detectable_by_rules
+CO-02,growth_mismatch,Rationale states 6% growth; the numbers imply about 14%,True
+CO-03,missing_seasonality,Flat quarterly profile for a business with a strong Q4 peak,True
+CO-04,scenario_order,Downside revenue is higher than base in 2025Q3,True
+CO-05,arithmetic,Operating income does not equal revenue x margin in 2025Q2,True
+CO-06,false_confidence,80% range is far narrower than the company's past volatility,True
+CO-07,bad_input_data,One quarter loaded in the wrong unit and one row duplicated,True
+CO-08,margin_outlier,Margin jumps well above anything in five years of history,True
+CO-09,structural_break,Demand falls in 2025; nothing in the history signals it,False
+CO-10,irrelevant_driver,"Rationale credits store openings, but this is a software company",False
